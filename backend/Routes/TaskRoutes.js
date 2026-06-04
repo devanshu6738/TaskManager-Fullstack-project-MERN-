@@ -6,7 +6,7 @@ const {
   GetAllTasks,
   UpdateTask,
   DeleteTask,
-} = require("../Controllers/taskController");
+} = require("../Controllers/TaskController");
 
 // Create Task
 router.post("/", CreateTask);
